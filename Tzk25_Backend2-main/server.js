@@ -12,7 +12,7 @@ import eventRoutes from './routes/eventRoutes.js';
 import workshopRoutes from './routes/workshopRoutes.js';
 import adminRoutes from './routes/adminRoutes.js';
 import userRoutes from './routes/userRoutes.js';
-//import hackathonRoutes from './routes/hackathonRoutes.js';
+import hackathonRoutes from './routes/hackathonRoutes.js';
 
 // Connect to database
 connectDB();
@@ -35,7 +35,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use('/auth', authRoutes);
 app.use('/events', eventRoutes);
 app.use('/workshops', workshopRoutes);
-//app.use('/hackathons',hackathonRoutes);
+app.use('/hackathons', hackathonRoutes);
 app.use('/admin', adminRoutes);
 app.use('/user',userRoutes);
 

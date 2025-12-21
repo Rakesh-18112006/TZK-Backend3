@@ -37,6 +37,10 @@ const UserSchema = new mongoose.Schema(
       type: [{ type: mongoose.Schema.Types.ObjectId, ref: "Workshop" }],
       default: [],
     },
+    regHackathons: {
+      type: [{ type: mongoose.Schema.Types.ObjectId, ref: "Hackathon" }],
+      default: [],
+    },
 
     razorpay_order_id: String,
     mode: String,
